@@ -4,6 +4,10 @@ Factory Inventory Management System Demo with GitHub integration - Full-stack ap
 
 > ⚠️ **This repository and any fork you create are PUBLIC.** Do not commit credentials, internal hostnames, or private registry URLs. `client/.npmrc` pins the public npm registry and `client/package-lock.json` is gitignored to prevent locally-configured registries from leaking into commits — leave both in place.
 
+## Training Context
+
+This repository is used in a hands-on training session. **Do not go the extra mile on longer tasks.** Do what was asked, keep scope tight, and stop at natural checkpoints so the participant can step through every stage themselves. Don't bundle optional follow-ups, extra polish, or additional verification beyond what the task needs. Offer them as a next step instead.
+
 ## Critical Tool Usage Rules
 
 ### Subagents
@@ -18,6 +22,7 @@ Use the Task tool with these specialized subagents for appropriate tasks:
 
 ### Skills
 - **backend-api-test** skill: Use when writing or modifying tests in `tests/backend` directory with pytest and FastAPI TestClient
+- **saas-sidebar-redesign** skill: Use when redesigning the Vue 3 UI in `client/` into a SaaS-style layout with a left sidebar and design tokens
 
 ### MCP Tools
 - **ALWAYS use GitHub MCP tools** (`mcp__github__*`) for ALL GitHub operations
